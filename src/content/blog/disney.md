@@ -2,7 +2,7 @@
 title: 'Disney World: roteiro de 5 dias para aproveitar tudo (ou quase)'
 description: 'Magic Kingdom, EPCOT, Hollywood Studios e Animal Kingdom. Como planejar, economizar e não enlouquecer.'
 pubDate: '2024-09-05'
-heroImage: '../../assets/blog-placeholder-4.jpg'
+heroImage: '../../assets/disney.jpg'
 ---
 
 A Disney não é só para criança. É para quem quer se sentir criança de novo — e eu me senti completamente. Mas exige planejamento: sem ele, você perde tempo de fila e gasta mais do que precisa.

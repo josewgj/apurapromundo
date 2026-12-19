@@ -6,6 +6,7 @@ import FormattedDate from '../components/FormattedDate.astro';
 import Header from '../components/Header.astro';
 import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
 
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const posts = (await getCollection('blog')).sort(
 	(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
 ).slice(0, 6);
@@ -24,8 +25,8 @@ const posts = (await getCollection('blog')).sort(
 			<div class="hero-text">
 				<h1>Do Jardim Apurá<br/><span>para o mundo</span> 🌍</h1>
 				<p>Cresci no Jardim Apurá (SP) e nunca imaginei que um dia estaria na Grécia, em Las Vegas ou em Portugal. Aqui conto como cheguei lá — e como você também pode.</p>
-				<a href="/blog" class="btn">Ver todos os destinos</a>
-				<a href="/sobre" class="btn btn-outline">Minha história</a>
+				<a href={`${base}/blog`} class="btn">Ver todos os destinos</a>
+				<a href={`${base}/sobre`} class="btn btn-outline">Minha história</a>
 			</div>
 		</section>
 
@@ -35,7 +36,7 @@ const posts = (await getCollection('blog')).sort(
 			<ul class="post-grid">
 				{posts.map((post) => (
 					<li>
-						<a href={`/blog/${post.id}/`}>
+						<a href={`${base}/blog/${post.id}/`}>
 							{post.data.heroImage && (
 								<img src={post.data.heroImage} alt={post.data.title} />
 							)}
@@ -49,7 +50,7 @@ const posts = (await getCollection('blog')).sort(
 				))}
 			</ul>
 			<div class="center">
-				<a href="/blog" class="btn">Ver todos os destinos →</a>
+				<a href={`${base}/blog`} class="btn">Ver todos os destinos →</a>
 			</div>
 
 			<!-- Redes sociais -->

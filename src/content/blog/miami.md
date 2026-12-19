@@ -47,6 +47,21 @@ Wynwood é um antigo bairro industrial transformado em galeria a céu aberto. Os
 - Melhor época: **novembro a abril** (sem furacões e menos úmido)
 - De Miami dá para fazer day trip para **Key West** de carro (~3h) — vale muito
 
+
+## Quanto custou de verdade
+
+Na minha viagem de **19 a 27/12/2025** (5 pessoas), os valores reais que consegui confirmar nas reservas foram:
+
+| Item | Valor real |
+|------|------------|
+| Voo São Paulo–Miami, só ida (5 bilhetes) | R$ 16.218,22 |
+| Airbnb em Brickell, 7 noites, 5 hóspedes | R$ 9.260,60 |
+| **Subtotal conhecido** | **R$ 25.478,82** |
+
+Atenção: esse subtotal está **incompleto** — não inclui o voo de volta nem alimentação, passeios e compras. É o valor confirmado nas reservas, sem chute.
+
 ---
 
 📱 **Fotos e vídeos de Miami no [Instagram](https://www.instagram.com/apurapromundo) e [TikTok](https://www.tiktok.com/@apurapromundo).**
+
+📱 **Segue o [@apurapromundo no Instagram](https://www.instagram.com/apurapromundo) e no [YouTube](https://www.youtube.com/@apurapromundo) — toda semana uma viagem com preços reais.**

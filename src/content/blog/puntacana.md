@@ -49,6 +49,19 @@ Para Punta Cana, sim. Os resorts all inclusive dominicanos têm boa relação cu
 - Água dentro do resort é incluída, mas não beba da torneira fora dele
 - **Julho a agosto** e **dezembro a janeiro** são alta temporada — reserve com antecedência
 
+
+## Quanto custou de verdade
+
+Na minha viagem de **julho/2023**, o valor real que consegui confirmar nas reservas foi o voo de volta:
+
+| Item | Valor real |
+|------|------------|
+| Voo Punta Cana–Panamá–São Paulo (17/07/2023, com assentos) | R$ 7.408,33 |
+
+O voo de ida e a hospedagem dessa viagem não estavam nos e-mails que levantei, então não vou inventar um total. Quando eu confirmar esses valores, atualizo aqui.
+
 ---
 
 📱 **Os melhores momentos de Punta Cana estão no [TikTok](https://www.tiktok.com/@apurapromundo) e [Instagram](https://www.instagram.com/apurapromundo).**
+
+📱 **Segue o [@apurapromundo no Instagram](https://www.instagram.com/apurapromundo) e no [YouTube](https://www.youtube.com/@apurapromundo) — toda semana uma viagem com preços reais.**

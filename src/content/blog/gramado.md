@@ -2,6 +2,7 @@
 title: 'Gramado: quanto custou de verdade nossa viagem em família'
 description: 'Porto Alegre + Gramado em jul-ago/2026: voo, hotéis e carro somaram R$ 6.845,46. Valores reais das reservas, sem média de internet.'
 pubDate: '2026-12-19'
+category: 'destino'
 heroImage: '../../assets/gramado.jpg'
 ---
 

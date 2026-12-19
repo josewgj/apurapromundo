@@ -31,14 +31,37 @@ Wynwood é um antigo bairro industrial transformado em galeria a céu aberto. Os
 - **Versailles Restaurant** — o mais famoso restaurante cubano de Miami, obrigatório
 - **Domino Park** — velho cubanos jogando dominó, uma cena única
 
-## Quanto custa Miami
+## Quanto custou de verdade (dezembro/2025)
 
-| Item | Custo médio |
-|------|-------------|
+Na nossa viagem de **19 a 27/12/2025**, para **5 pessoas**, o que está fechado nas reservas é:
+
+| Item | Valor real |
+|------|------------|
+| Voo São Paulo–Miami, só ida (5 bilhetes) | R$ 16.218,22 |
+| Airbnb em Brickell (7 noites, 5 hóspedes) | R$ 9.260,60 |
+| **Subtotal conhecido** | **R$ 25.478,82** |
+
+Esse subtotal é **incompleto**: o voo de retorno não está localizado nas reservas, e alimentação, carro e passeios ficaram fora.
+
+## Quanto sai por dia
+
+Só com o subtotal conhecido, sem inventar o resto:
+
+- **Reservas conhecidas por dia:** R$ 25.478,82 ÷ 8 dias = **R$ 3.184,85/dia** para as 5 pessoas
+- **Por pessoa:** R$ 3.184,85 ÷ 5 = **R$ 636,97/dia**, ainda sem o retorno
+- **Hospedagem:** R$ 9.260,60 ÷ 7 noites = **R$ 1.322,94/noite** para o grupo, ou **R$ 264,59 por pessoa/noite**
+- **Voo de ida:** R$ 16.218,22 ÷ 5 = **R$ 3.243,64 por pessoa**
+
+## Estimativa de mercado (referência 2026)
+
+Faixas genéricas para planejar, não são o que eu paguei:
+
+| Item | Estimativa |
+|------|------------|
 | Passagem (São Paulo–Miami) | R$ 2.500 – R$ 4.000 |
 | Hotel em South Beach por noite | US$ 150 – US$ 400 |
 | Hotel em Miami Beach (fora da orla) | US$ 80 – US$ 180 |
-| Alimentação por dia | US$ 40 – US$ 100 |
+| Alimentação por dia, por pessoa | US$ 40 – US$ 100 |
 
 ## Dicas práticas
 

@@ -44,14 +44,38 @@ Portugal foi minha porta de entrada para a Europa. E não é à toa: mesma líng
 - **Ribeira** — a orla histórica, Patrimônio UNESCO
 - **Francesinha** — o prato típico portuense, obrigatório
 
-## Quanto custa Portugal
+## Quanto custou de verdade (julho/2024)
 
-| Item | Custo médio |
-|------|-------------|
+Nossa viagem real foi **Lisboa + Carvoeiro, no Algarve**, de 09 a 21/07/2024, para **4 adultos + 1 criança** em 2 quartos. O roteiro do Porto acima é sugestão para uma próxima; naquela viagem não dormimos lá. Valores reais das reservas, cada um na sua moeda, sem conversão:
+
+| Item | Valor real |
+|------|------------|
+| Voos São Paulo–Lisboa–São Paulo (5 passageiros) | R$ 33.090,06 |
+| Hotéis em Lisboa e Carvoeiro (12 diárias, 2 quartos) | € 2.869,58 |
+| Carro alugado em Lisboa (12 a 21/07/2024) | US$ 619,50 |
+
+Imposto municipal de Lisboa não está todo incluído nesse total de hotéis. Não somo as três moedas num total único porque isso esconderia o câmbio do dia.
+
+## Quanto sai por dia
+
+Contas separadas por moeda, para o grupo de 5 pessoas:
+
+- **Voos amortizados:** R$ 33.090,06 ÷ 12 dias = **R$ 2.757,51/dia** para o grupo; por pessoa, R$ 33.090,06 ÷ 5 = **R$ 6.618,01** a passagem completa
+- **Hospedagem:** € 2.869,58 ÷ 12 noites = **€ 239,13/noite** pelos 2 quartos, ou **€ 119,57/noite por quarto**
+- **Carro:** US$ 619,50 ÷ 9 dias de locação = **US$ 68,83/dia**, já com cadeirinha
+
+Alimentação e passeios ficaram fora: não tenho esses gastos fechados nas reservas.
+
+## Estimativa de mercado (referência 2026)
+
+Faixas genéricas para planejar, não são o que eu paguei:
+
+| Item | Estimativa |
+|------|------------|
 | Passagem (São Paulo–Lisboa) | R$ 2.800 – R$ 4.500 |
-| Hospedagem por noite | R$ 180 – R$ 450 |
-| Alimentação por dia | R$ 80 – R$ 150 |
-| Transporte interno (trem/metrô) | R$ 20 – R$ 60 por dia |
+| Hospedagem por noite | € 70 – € 150 |
+| Alimentação por dia, por pessoa | € 30 – € 60 |
+| Transporte interno (trem/metrô) | € 5 – € 15 por dia |
 
 ## Dicas práticas
 

@@ -38,14 +38,26 @@ Cara, mas dá para controlar:
 - Café da manhã no hotel antes de entrar economiza muito
 - Mickey Waffle é obrigatório pelo menos uma vez 🧇
 
-## Quanto custa a Disney
+## Quanto sai por dia
 
-| Item | Custo médio |
+Não tenho o fechamento das minhas reservas de Orlando localizado (hospedagem e ingressos), então não mostro um total real meu aqui. Pela estimativa abaixo:
+
+- **Por pessoa, dentro do parque:** ingresso US$ 109 – US$ 189 + alimentação US$ 40 – US$ 100 = **US$ 149 – US$ 289/dia**
+- **Quarto fora da Disney:** mais **US$ 70 – US$ 200/noite** por quarto, dividido por quem estiver nele
+- **Quarto em hotel Disney:** mais **US$ 150 – US$ 600/noite** por quarto
+
+Lightning Lane, estacionamento e compras entram por fora.
+
+## Estimativa de mercado (referência 2026)
+
+Faixas genéricas para planejar, não são o que eu paguei:
+
+| Item | Estimativa |
 |------|-------------|
 | Ingresso por dia (1 parque) | US$ 109 – US$ 189 |
 | Hotel Disney por noite | US$ 150 – US$ 600 |
 | Hotel fora da Disney (International Drive) | US$ 70 – US$ 200 |
-| Alimentação dentro do parque por dia | US$ 40 – US$ 100 |
+| Alimentação dentro do parque por dia, por pessoa | US$ 40 – US$ 100 |
 
 ## Dicas práticas
 

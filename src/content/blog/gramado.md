@@ -28,7 +28,15 @@ Valores reais das reservas, para 2 adultos + 1 criança:
 | Carro alugado em Porto Alegre (27/07 a 02/08/2026) | R$ 2.413,68 |
 | **Total** | **R$ 6.845,46** |
 
-Alimentação, passeios e compras ficaram fora dessa conta — é voo + hospedagem + carro, exatamente como saiu nas reservas.
+Alimentação, passeios e compras ficaram fora dessa conta — é voo + hospedagem + carro, exatamente como saiu nas reservas. O voo soma tarifa + assentos individuais; os recibos trazem um campo "outras" próximo do valor dos assentos, então tratei como provável dupla contagem e não somei duas vezes.
+
+## Quanto sai por dia
+
+- **Reservas por dia:** R$ 6.845,46 ÷ 7 dias = **R$ 977,92/dia** para a família (2 adultos + 1 criança), sem alimentação e passeios
+- **Por pessoa:** R$ 977,92 ÷ 3 = **R$ 325,97/dia**
+- **Hospedagem:** R$ 2.716,08 ÷ 6 diárias = **R$ 452,68/noite**
+- **Carro:** R$ 2.413,68 ÷ 6 diárias de locação = **R$ 402,28/dia**, já com proteções e adicionais
+- **Voo:** R$ 1.715,70 ÷ 3 passageiros = **R$ 571,90 por pessoa**, ida e volta com assentos
 
 ## O que eu faria de novo
 

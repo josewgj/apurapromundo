@@ -2,6 +2,7 @@
 title: 'Pesquisei com o Muse: como uso IA para planejar minhas viagens'
 description: 'O passo a passo que uso com meu assistente de IA para pesquisar preços reais, montar roteiro e comparar destinos antes de embarcar.'
 pubDate: '2026-12-19'
+category: 'dica'
 ---
 
 Eu uso o Muse, meu assistente de inteligência artificial, para pesquisar minhas viagens. Não é anúncio nem parceria: sou usuário, pago meu plano e conto aqui o que funciona de verdade para mim. Virou até série nos vídeos do canal, a "Pesquisei com o Muse".

@@ -2,6 +2,16 @@
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const temas = [
+	{ id: 'passagens', rotulo: '✈️ Passagens' },
+	{ id: 'hospedagem', rotulo: '🏨 Hospedagem' },
+	{ id: 'seguro', rotulo: '🛡️ Seguro viagem' },
+	{ id: 'dinheiro', rotulo: '💳 Dinheiro e cartão' },
+	{ id: 'mala', rotulo: '🧳 Mala' },
+	{ id: 'apps', rotulo: '📱 Apps' },
+];
 ---
 
 <!doctype html>
@@ -18,7 +28,18 @@ import Header from '../components/Header.astro';
 			<h1>Dicas de Viagem ✈️</h1>
 			<p class="intro">O que aprendi viajando — para você não cometer os mesmos erros que eu cometi.</p>
 
-			<section class="dica-section">
+			<a class="destaque" href={`${base}/blog/pesquisei-com-o-muse/`}>
+				<span class="destaque-tag">Dica em destaque</span>
+				<strong>Pesquisei com o Muse: como uso IA para planejar minhas viagens</strong>
+				<span class="destaque-desc">O passo a passo que uso para pesquisar preços reais, montar roteiro e comparar destinos antes de embarcar.</span>
+				<span class="destaque-cta">Ler a dica →</span>
+			</a>
+
+			<nav class="indice" aria-label="Temas das dicas">
+				{temas.map((tema) => <a href={`#${tema.id}`}>{tema.rotulo}</a>)}
+			</nav>
+
+			<section class="dica-card" id="passagens">
 				<h2>✈️ Como achar passagem barata</h2>
 				<ul>
 					<li><strong>Google Flights</strong> — ative alertas de preço para o destino que você quer</li>
@@ -30,7 +51,7 @@ import Header from '../components/Header.astro';
 				</ul>
 			</section>
 
-			<section class="dica-section">
+			<section class="dica-card" id="hospedagem">
 				<h2>🏨 Como escolher e economizar na hospedagem</h2>
 				<ul>
 					<li><strong>Booking.com e Airbnb</strong> — compare os dois antes de decidir</li>
@@ -42,7 +63,7 @@ import Header from '../components/Header.astro';
 				</ul>
 			</section>
 
-			<section class="dica-section">
+			<section class="dica-card" id="seguro">
 				<h2>🛡️ Seguro viagem: não viaje sem</h2>
 				<ul>
 					<li>É <strong>obrigatório</strong> para entrar na Europa (Schengen)</li>
@@ -53,7 +74,7 @@ import Header from '../components/Header.astro';
 				</ul>
 			</section>
 
-			<section class="dica-section">
+			<section class="dica-card" id="dinheiro">
 				<h2>💳 Dinheiro e cartão no exterior</h2>
 				<ul>
 					<li><strong>Cartão Wise</strong> — sem taxa de câmbio na maioria das moedas</li>
@@ -64,10 +85,10 @@ import Header from '../components/Header.astro';
 				</ul>
 			</section>
 
-			<section class="dica-section">
+			<section class="dica-card" id="mala">
 				<h2>🧳 O que levar na mala</h2>
 				<ul>
-					<li>Adapatdor universal de tomada — essencial na Europa</li>
+					<li>Adaptador universal de tomada — essencial na Europa</li>
 					<li>Carregador portátil (powerbank) — salva vidas em dias longos</li>
 					<li>Remédios básicos: analgésico, antidiarreico, protetor solar</li>
 					<li>Cópia digital dos documentos no Google Drive ou iCloud</li>
@@ -76,7 +97,7 @@ import Header from '../components/Header.astro';
 				</ul>
 			</section>
 
-			<section class="dica-section">
+			<section class="dica-card" id="apps">
 				<h2>📱 Apps indispensáveis para viagem</h2>
 				<ul>
 					<li><strong>Google Maps</strong> — funciona offline (baixe o mapa antes)</li>
@@ -98,21 +119,86 @@ import Header from '../components/Header.astro';
 		color: rgb(var(--gray));
 		margin-bottom: 2em;
 	}
-	.dica-section {
-		margin-bottom: 2.5em;
-		padding-bottom: 2em;
-		border-bottom: 1px solid rgb(var(--gray-light));
+	.destaque {
+		display: block;
+		background: var(--accent-light);
+		border-radius: 12px;
+		padding: 1.6em 1.8em;
+		margin-bottom: 2em;
+		text-decoration: none;
+		color: inherit;
+		transition: box-shadow 0.2s;
 	}
-	.dica-section:last-child { border-bottom: none; }
-	.dica-section h2 {
-		font-size: 1.3em;
-		color: var(--accent);
+	.destaque:hover {
+		box-shadow: var(--box-shadow);
+	}
+	.destaque-tag {
+		display: block;
+		font-size: 0.75em;
+		letter-spacing: 0.15em;
+		text-transform: uppercase;
+		color: rgb(var(--gray));
+		margin-bottom: 0.6em;
+	}
+	.destaque strong {
+		display: block;
+		font-family: Georgia, serif;
+		font-weight: normal;
+		font-size: 1.4em;
+		line-height: 1.25;
+		color: rgb(var(--black));
+		margin-bottom: 0.4em;
+	}
+	.destaque-desc {
+		display: block;
+		color: rgb(var(--gray));
 		margin-bottom: 0.8em;
 	}
-	.dica-section ul {
-		padding-left: 1.5em;
+	.destaque-cta {
+		font-size: 0.85em;
+		letter-spacing: 0.05em;
+		text-transform: uppercase;
+		color: rgb(var(--black));
+		border-bottom: 1px solid rgb(var(--black));
+		padding-bottom: 2px;
 	}
-	.dica-section li {
+	.indice {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.6em;
+		margin-bottom: 2.5em;
+	}
+	.indice a {
+		font-size: 0.9em;
+		text-decoration: none;
+		color: rgb(var(--gray-dark));
+		border: 1px solid rgb(var(--gray-light));
+		border-radius: 999px;
+		padding: 0.4em 1em;
+		transition: background 0.15s;
+	}
+	.indice a:hover {
+		background: var(--accent-light);
+	}
+	.dica-card {
+		border: 1px solid rgb(var(--gray-light));
+		border-radius: 12px;
+		padding: 1.6em 1.8em;
+		margin-bottom: 1.5em;
+		scroll-margin-top: 2em;
+	}
+	.dica-card h2 {
+		font-size: 1.3em;
+		margin: 0 0 0.8em;
+	}
+	.dica-card ul {
+		padding-left: 1.2em;
+		margin: 0;
+	}
+	.dica-card li {
 		margin-bottom: 0.5em;
+	}
+	.dica-card li:last-child {
+		margin-bottom: 0;
 	}
 </style>

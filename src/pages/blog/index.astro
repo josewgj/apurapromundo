@@ -8,9 +8,11 @@ import Header from '../../components/Header.astro';
 import { SITE_DESCRIPTION, SITE_TITLE } from '../../consts';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const posts = (await getCollection('blog')).sort(
+const all = (await getCollection('blog')).sort(
 	(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
 );
+const destinos = all.filter((post) => post.data.category === 'destino');
+const dicas = all.filter((post) => post.data.category === 'dica');
 ---
 
 <!doctype html>
@@ -70,6 +72,47 @@ const posts = (await getCollection('blog')).sort(
 			ul a:hover img {
 				box-shadow: var(--box-shadow);
 			}
+			.section-title {
+				font-size: 0.75em;
+				letter-spacing: 0.15em;
+				text-transform: uppercase;
+				color: rgb(var(--gray));
+				margin: 0 0 1.5em;
+				font-weight: normal;
+			}
+			.dicas-section {
+				margin-top: 3.5em;
+				border-top: 1px solid rgb(var(--gray-light));
+				padding-top: 2.5em;
+			}
+			.dica-list li {
+				width: 100%;
+			}
+			.dica-list li:first-child {
+				text-align: left;
+				margin-bottom: 0;
+			}
+			.dica-list li:first-child .title {
+				font-size: 1.3rem;
+			}
+			.dica-list a {
+				background: var(--accent-light);
+				border-radius: 12px;
+				padding: 1.2em 1.4em;
+			}
+			.dica-list .desc {
+				color: rgb(var(--gray));
+				margin: 0.4em 0;
+			}
+			.dicas-link {
+				margin-top: 1.2em;
+			}
+			.dicas-link a {
+				color: rgb(var(--black));
+				text-decoration: none;
+				border-bottom: 1px solid rgb(var(--black));
+				padding-bottom: 2px;
+			}
 			@media (max-width: 720px) {
 				ul {
 					gap: 0.5em;
@@ -90,9 +133,10 @@ const posts = (await getCollection('blog')).sort(
 	<body>
 		<Header />
 		<main>
+			<h2 class="section-title">Destinos</h2>
 			<section>
 				<ul>
-					{posts.map((post) => (
+					{destinos.map((post) => (
 						<li>
 							<a href={`${base}/blog/${post.id}/`}>
 								{post.data.heroImage && (
@@ -107,6 +151,23 @@ const posts = (await getCollection('blog')).sort(
 					))}
 				</ul>
 			</section>
+			{dicas.length > 0 && (
+				<section class="dicas-section">
+					<h2 class="section-title">Dicas</h2>
+					<ul class="dica-list">
+						{dicas.map((post) => (
+							<li>
+								<a href={`${base}/blog/${post.id}/`}>
+									<h4 class="title">{post.data.title}</h4>
+									<p class="desc">{post.data.description}</p>
+									<p class="date"><FormattedDate date={post.data.pubDate} /></p>
+								</a>
+							</li>
+						))}
+					</ul>
+					<p class="dicas-link"><a href={`${base}/dicas`}>Ver todas as dicas →</a></p>
+				</section>
+			)}
 		</main>
 		<Footer />
 	</body>

@@ -28,14 +28,36 @@ Sim, mas planeje com antecedência. Santorini é cara — especialmente em julho
 - Use o ônibus local (ktel) em vez de aluguel de carro ou ATV
 - Supermercado local para café da manhã e lanches
 
-## Quanto custa ir à Grécia
+## Quanto custou de verdade (Rhodes, setembro/2019)
 
-| Item | Custo médio |
+O que tenho fechado das reservas é de **Faliraki, em Rhodes**, não de Santorini:
+
+| Item | Valor real |
+|------|------------|
+| Apartamento em Faliraki (4 diárias) | € 108,00 |
+| Voo Aegean (2 adultos, com bagagem e assentos) | € 235,42 |
+
+Outro voo para Rhodes existe nas reservas, mas sem valor localizado. Ou seja: **não tenho o total real da viagem à Grécia**.
+
+## Quanto sai por dia
+
+Com os dados reais de 2019:
+
+- **Hospedagem:** € 108,00 ÷ 4 diárias = **€ 27,00/noite**, fora a taxa governamental de € 0,50/diária
+- **Voo Aegean:** € 235,42 ÷ 2 adultos = **€ 117,71 por pessoa**
+
+Para planejar hoje, pela estimativa abaixo, hospedagem + alimentação saem por cerca de **€ 90 – € 210/dia** (quarto + comida de 1 pessoa), sem passagem e sem ferry.
+
+## Estimativa de mercado (referência 2026)
+
+Faixas genéricas para planejar, não são o que eu paguei:
+
+| Item | Estimativa |
 |------|-------------|
 | Passagem (Brasil–Atenas) | R$ 3.500 – R$ 5.500 |
-| Hospedagem por noite | R$ 200 – R$ 600 |
-| Alimentação por dia | R$ 100 – R$ 200 |
-| Ferry (Atenas–Santorini) | R$ 150 – R$ 300 |
+| Hospedagem por noite | € 60 – € 150 |
+| Alimentação por dia, por pessoa | € 30 – € 60 |
+| Ferry (Atenas–Santorini) | € 40 – € 90 |
 
 ## O que não pode faltar na mala
 

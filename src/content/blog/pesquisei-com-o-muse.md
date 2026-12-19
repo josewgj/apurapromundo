@@ -31,7 +31,7 @@ Para escolher destino, peço comparação direta: "Compara Punta Cana e Miami: p
 
 - **Gramado** — quanto custou a viagem, somando as reservas reais
 - **Disney** — ordem dos parques do mais leve pro mais cansativo, dia de descanso no meio e orçamento separado
-- **Portugal** — quantos dias em Lisboa e no Algarve, bairros pra ficar e total em euros
+- **Portugal** — quantos dias em Lisboa e no Algarve, bairros pra ficar e valores separados por moeda (voos em reais, hotéis em euros, carro em dólares)
 - **Punta Cana x Miami** — preço, o que está incluído e melhor época
 
 ## O que a IA não faz por você

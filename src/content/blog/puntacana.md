@@ -33,10 +33,20 @@ Para Punta Cana, sim. Os resorts all inclusive dominicanos têm boa relação cu
 - **Buggy pela praia** — passeio no barro, cavernas e praias locais
 - **Cenotes (piscinas naturais)** — água doce cristalina no meio da selva
 
-## Quanto custa Punta Cana
+## Quanto custou de verdade (julho/2023)
 
-| Item | Custo médio |
-|------|-------------|
+Das minhas reservas de julho/2023, o único valor fechado que localizei é o **voo de retorno Punta Cana–São Paulo: R$ 7.408,33**, já com assentos. O voo de ida e a hospedagem não estão localizados, então **não tenho um total real dessa viagem** e não vou inventar um.
+
+## Quanto sai por dia
+
+Sem ida e hospedagem, não dá para calcular meu custo real por dia. Com a estimativa de mercado abaixo, um pacote all inclusive de 7 noites para 2 pessoas sai por R$ 6.000 ÷ 7 = **R$ 857,14/dia** até R$ 12.000 ÷ 7 = **R$ 1.714,29/dia** para o casal, já com comida e bebida no resort. Passagem e passeios entram por fora.
+
+## Estimativa de mercado (referência 2026)
+
+Faixas genéricas para planejar, não são o que eu paguei:
+
+| Item | Estimativa |
+|------|------------|
 | Pacote all inclusive (7 noites, 2 pessoas) | R$ 6.000 – R$ 12.000 |
 | Passagem São Paulo–Punta Cana | R$ 1.800 – R$ 3.500 |
 | Passeio Ilha Saona | US$ 60 – US$ 90 por pessoa |

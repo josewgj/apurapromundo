@@ -59,6 +59,19 @@ Portugal foi minha porta de entrada para a Europa. E não é à toa: mesma líng
 - Prova a ginjinha (licor de ginja) na Rua das Portas de Santo Antão
 - Janeiro a março: preços baixos, menos turista, pode chover
 
+
+## Quanto custou de verdade
+
+Na minha viagem de **09 a 21/07/2024** (Lisboa + Carvoeiro/Algarve, 4 adultos + 1 criança, 2 quartos nos hotéis), os valores reais das reservas foram:
+
+| Item | Valor real |
+|------|------------|
+| Voos São Paulo–Lisboa–São Paulo (LATAM + TAP, todos os passageiros) | R$ 33.090,06 |
+| Hotéis em Lisboa e Carvoeiro (12 diárias, 2 quartos) | € 2.869,58 |
+| Carro alugado em Lisboa (12 a 21/07/2024) | US$ 619,50 |
+
+Sem conversão entre moedas: é exatamente o que saiu em cada reserva. Alimentação, passeios e compras ficaram fora dessa conta.
+
 ---
 
 📱 **Veja o vlog completo de Portugal no [YouTube](https://www.youtube.com/@apurapromundo) e fotos no [Instagram](https://www.instagram.com/apurapromundo).**

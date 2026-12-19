@@ -2,7 +2,7 @@
 title: 'Grécia: o destino que parece irreal (e é acessível)'
 description: 'Santorini, Atenas e praias de água cristalina. Roteiro, custos e dicas de quem foi e voltou apaixonado.'
 pubDate: '2024-06-10'
-heroImage: '../../assets/blog-placeholder-1.jpg'
+heroImage: '../../assets/grecia.jpg'
 ---
 
 A Grécia estava na minha lista de sonhos há anos. E quando finalmente fui, entendi por que todo mundo que vai quer voltar.

@@ -6,16 +6,16 @@ category: 'destino'
 heroImage: '../../assets/gramado.jpg'
 ---
 
-Gramado é aquele destino que todo brasileiro quer conhecer — e que muita gente acha caro antes mesmo de pesquisar. Fomos em família, de **27/07 a 02/08/2026**, passando por Porto Alegre na ida e na volta, e eu somei tudo que saiu nas reservas.
+Muita gente acha Gramado caro antes de pesquisar. Fomos em família, de **27/07 a 02/08/2026**, passando por Porto Alegre na ida e na volta. Somei tudo que saiu nas reservas e o total está abaixo.
 
 ## O roteiro que fizemos
 
-- **Porto Alegre** — 1 noite na chegada e 1 noite antes do voo de volta
-- **Gramado** — 4 noites, base para conhecer a Serra Gaúcha
-- **Skyglass, em Canela** — a plataforma de vidro sobre o cânion, o passeio mais impressionante da viagem
-- **Lago Negro** — pedalinho, pinheiros e aquele clima europeu
-- **Mini Mundo** — a cidade em miniatura que encanta criança e adulto
-- **Reino do Chocolate** — porque Gramado sem chocolate não é Gramado
+- **Porto Alegre**: 1 noite na chegada e 1 noite antes do voo de volta
+- **Gramado**: 4 noites, nossa base na Serra Gaúcha
+- **Skyglass, em Canela**: plataforma de vidro sobre o cânion. Foi o passeio que mais impressionou a gente
+- **Lago Negro**: pedalinho e pinheiros em volta do lago
+- **Mini Mundo**: cidade em miniatura. Minha filha adorou, eu também
+- **Reino do Chocolate**: parada obrigatória para quem vai com criança
 
 ## Quanto custou de verdade
 
@@ -28,7 +28,7 @@ Valores reais das reservas, para 2 adultos + 1 criança:
 | Carro alugado em Porto Alegre (27/07 a 02/08/2026) | R$ 2.413,68 |
 | **Total** | **R$ 6.845,46** |
 
-Alimentação, passeios e compras ficaram fora dessa conta — é voo + hospedagem + carro, exatamente como saiu nas reservas. O voo soma tarifa + assentos individuais; os recibos trazem um campo "outras" próximo do valor dos assentos, então tratei como provável dupla contagem e não somei duas vezes.
+Esse total é só voo, hospedagem e carro. Alimentação, passeios e compras ficaram fora.
 
 ## Quanto sai por dia
 
@@ -46,4 +46,4 @@ Alimentação, passeios e compras ficaram fora dessa conta — é voo + hospedag
 
 ---
 
-📱 **Segue o [@apurapromundo no Instagram](https://www.instagram.com/apurapromundo) e no [YouTube](https://www.youtube.com/@apurapromundo) — toda semana uma viagem com preços reais.**
+📱 **Segue o [@apurapromundo no Instagram](https://www.instagram.com/apurapromundo) e no [YouTube](https://www.youtube.com/@apurapromundo). Toda semana uma viagem com preços reais.**

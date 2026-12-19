@@ -7,9 +7,9 @@ category: 'dica'
 
 Eu uso o Muse, meu assistente de inteligência artificial, para pesquisar minhas viagens. Não é anúncio nem parceria: sou usuário, pago meu plano e conto aqui o que funciona de verdade para mim. Virou até série nos vídeos do canal, a "Pesquisei com o Muse".
 
-## O segredo é pedir certo
+## Pedir certo faz diferença
 
-IA genérica devolve resposta genérica. O que muda o jogo é pedir com destino, datas e formato de resposta. Meu pedido padrão tem 4 partes:
+Pedido vago volta resposta vaga. Eu passo destino, datas e o formato que quero. Meu pedido padrão tem 4 partes:
 
 ### 1. Diga o destino e as datas
 
@@ -17,7 +17,7 @@ IA genérica devolve resposta genérica. O que muda o jogo é pedir com destino,
 
 ### 2. Peça preços reais, separados
 
-"Separa voo, hotel e carro, com o valor de cada um." Foi assim que ele vasculhou minhas reservas de Gramado e achou: voo R$ 1.715,70, hotéis R$ 2.716,08, carro R$ 2.413,68 — total de R$ 6.845,46.
+"Separa voo, hotel e carro, com o valor de cada um." Foi assim que ele vasculhou minhas reservas de Gramado e achou: voo R$ 1.715,70, hotéis R$ 2.716,08, carro R$ 2.413,68. Total de R$ 6.845,46.
 
 ### 3. Peça o total e as fontes
 
@@ -29,10 +29,10 @@ Para escolher destino, peço comparação direta: "Compara Punta Cana e Miami: p
 
 ## Exemplos que já viraram vídeo
 
-- **Gramado** — quanto custou a viagem, somando as reservas reais
-- **Disney** — ordem dos parques do mais leve pro mais cansativo, dia de descanso no meio e orçamento separado
-- **Portugal** — quantos dias em Lisboa e no Algarve, bairros pra ficar e valores separados por moeda (voos em reais, hotéis em euros, carro em dólares)
-- **Punta Cana x Miami** — preço, o que está incluído e melhor época
+- **Gramado**: quanto custou a viagem, somando as reservas reais
+- **Disney**: ordem dos parques do mais leve pro mais cansativo, dia de descanso no meio e orçamento separado
+- **Portugal**: quantos dias em Lisboa e no Algarve, bairros pra ficar e valores separados por moeda (voos em reais, hotéis em euros, carro em dólares)
+- **Punta Cana x Miami**: preço, o que está incluído e melhor época
 
 ## O que a IA não faz por você
 
@@ -40,4 +40,4 @@ Ela pesquisa, compara e organiza, mas quem confere preço final, lê a letra mi�
 
 ---
 
-📱 **Segue o [@apurapromundo no Instagram](https://www.instagram.com/apurapromundo) e no [YouTube](https://www.youtube.com/@apurapromundo) — toda semana um episódio novo da série.**
+📱 **Segue o [@apurapromundo no Instagram](https://www.instagram.com/apurapromundo) e no [YouTube](https://www.youtube.com/@apurapromundo). Toda semana um episódio novo da série.**

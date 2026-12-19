@@ -1,16 +1,16 @@
 ---
-title: 'Punta Cana: o paraíso caribenho que cabe no bolso'
+title: 'Punta Cana: all inclusive no Caribe, com perrengue de passagem'
 description: 'Praias de água turquesa, all inclusive e dicas de quem foi pela primeira vez ao Caribe.'
 pubDate: '2024-04-20'
 category: 'destino'
 heroImage: '../../assets/puntacana.jpg'
 ---
 
-Punta Cana foi minha primeira viagem ao Caribe — e entendi de vez por que tantos brasileiros escolhem a República Dominicana como destino de férias. A água é daquele azul turquesa que você acha que é filtro de foto. Não é.
+Punta Cana foi minha primeira viagem ao Caribe. A água é azul turquesa de verdade, igual às fotos. Agora entendo por que tanto brasileiro vai para lá.
 
-## Por que Punta Cana vale cada centavo
+## O que tem em Punta Cana
 
-- Praia de Bávaro: considerada uma das mais bonitas do Caribe
+- Praia de Bávaro, a mais conhecida de lá
 - Resorts all inclusive muito bem estruturados
 - Voos diretos de São Paulo e Fortaleza
 - Não precisa de visto para brasileiros
@@ -18,7 +18,7 @@ Punta Cana foi minha primeira viagem ao Caribe — e entendi de vez por que tant
 
 ## All inclusive: vale a pena?
 
-Para Punta Cana, sim. Os resorts all inclusive dominicanos têm boa relação custo-benefício: comida, bebida (incluindo álcool), piscina, praia, shows noturnos, tudo incluso.
+Para Punta Cana, sim. Comida, bebida, piscina, praia e show estão no pacote. Você não precisa sair do resort para nada, se não quiser.
 
 **Resorts bem avaliados por brasileiros:**
 - Riu Bambu / Riu Palace Bavaro
@@ -28,10 +28,10 @@ Para Punta Cana, sim. Os resorts all inclusive dominicanos têm boa relação cu
 
 ## O que fazer além da praia
 
-- **Ilha Saona** — passeio de catamarã até uma ilha paradisíaca, obrigatório
-- **Altos de Chavón** — vilarejo de pedra no estilo mediterrâneo, estranho e charmoso
-- **Buggy pela praia** — passeio no barro, cavernas e praias locais
-- **Cenotes (piscinas naturais)** — água doce cristalina no meio da selva
+- **Ilha Saona**: passeio de catamarã. É o mais famoso de lá
+- **Altos de Chavón**: vilarejo de pedra em estilo mediterrâneo
+- **Buggy**: passeio no barro, com parada em caverna e praia
+- **Cenotes**: piscinas naturais de água doce
 
 ## Quanto custou de verdade (julho/2023)
 
@@ -59,10 +59,10 @@ Faixas genéricas para planejar, não são o que eu paguei:
 ## Dicas práticas
 
 - Leve **dólares em espécie** para gorjetas e compras fora do resort
-- As gorjetas são muito esperadas pelos funcionários do resort — tenha pequenos
+- Gorjeta é esperada no resort. Leve nota pequena
 - Protetor solar biodegradável é obrigatório em alguns passeios de snorkel
 - Água dentro do resort é incluída, mas não beba da torneira fora dele
-- **Julho a agosto** e **dezembro a janeiro** são alta temporada — reserve com antecedência
+- **Julho a agosto** e **dezembro a janeiro** são alta temporada. Reserve com antecedência
 
 ---
 

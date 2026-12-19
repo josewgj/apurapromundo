@@ -1,26 +1,26 @@
 ---
 title: 'Disney World: roteiro de 5 dias para aproveitar tudo (ou quase)'
-description: 'Magic Kingdom, EPCOT, Hollywood Studios e Animal Kingdom. Como planejar, economizar e não enlouquecer.'
+description: 'Magic Kingdom, EPCOT, Hollywood Studios e Animal Kingdom. Roteiro de 5 dias e custo por dia.'
 pubDate: '2024-09-05'
 category: 'destino'
 heroImage: '../../assets/disney.jpg'
 ---
 
-A Disney não é só para criança. É para quem quer se sentir criança de novo — e eu me senti completamente. Mas exige planejamento: sem ele, você perde tempo de fila e gasta mais do que precisa.
+Disney também é programa de adulto. Eu aproveitei tanto quanto minha filha. Mas sem planejamento você perde tempo em fila e gasta mais do que precisa.
 
 ## Os 4 parques da Disney World
 
-- **Magic Kingdom** — o clássico, o castelo, Space Mountain, Splash Mountain
-- **EPCOT** — viagem por culturas do mundo e atrações de tecnologia
-- **Hollywood Studios** — Star Wars Galaxy's Edge e os simuladores do Toy Story
-- **Animal Kingdom** — Pandora (Avatar) é simplesmente de outro nível
+- **Magic Kingdom**: o parque do castelo, com Space Mountain e Splash Mountain
+- **EPCOT**: pavilhões de vários países e atrações de tecnologia
+- **Hollywood Studios**: área de Star Wars e simuladores do Toy Story
+- **Animal Kingdom**: Pandora, a área de Avatar, é a parte mais bem feita
 
 ## Como economizar nos ingressos
 
-- Compre com antecedência no site oficial — preços sobem conforme a data se aproxima
-- Evite feriados americanos (Natal, Thanksgiving, 4 de julho) — filas absurdas
+- Compre com antecedência no site oficial. O preço sobe conforme a data chega
+- Evite feriados americanos (Natal, Thanksgiving, 4 de julho). A fila fica absurda
 - Período ótimo: **janeiro a março** (exceção: semana do Carnaval e feriados escolares)
-- **Disney+ assinantes** não têm desconto, mas o app My Disney Experience é essencial
+- Assinante Disney+ não tem desconto. O app My Disney Experience, esse sim, é essencial
 
 ## Lightning Lane: vale pagar?
 
@@ -34,9 +34,9 @@ O Lightning Lane (antigo FastPass pago) permite furar fila nas atrações mais p
 
 Cara, mas dá para controlar:
 - **Quick Service** (balcão) é bem mais barato que restaurante sentado
-- Leve água na mochila — refil gratuito em qualquer fonte de bebida
+- Leve água na mochila. Tem refil gratuito nas fontes de bebida
 - Café da manhã no hotel antes de entrar economiza muito
-- Mickey Waffle é obrigatório pelo menos uma vez 🧇
+- Mickey Waffle pelo menos uma vez 🧇
 
 ## Quanto sai por dia
 
@@ -63,9 +63,9 @@ Faixas genéricas para planejar, não são o que eu paguei:
 
 - Baixe o app **My Disney Experience** antes de chegar
 - Reserve restaurantes (principalmente Character Dining) com 60 dias de antecedência
-- Use tênis confortável — você vai andar mais de 20.000 passos por dia
+- Use tênis confortável. Você vai andar mais de 20.000 passos por dia
 - Chegue no parque **30 minutos antes** da abertura oficial
 
 ---
 
-📱 **Veja como foi minha Disney no [YouTube](https://www.youtube.com/@apurapromundo) — tem vídeo de cada parque.**
+📱 **Veja como foi minha Disney no [YouTube](https://www.youtube.com/@apurapromundo). Tem vídeo de cada parque.**

@@ -1,35 +1,35 @@
 ---
-title: 'Miami: praias, arte e comida boa — roteiro de 4 dias'
+title: 'Miami: praias, arte e comida boa. Roteiro de 4 dias'
 description: 'South Beach, Wynwood, Little Havana e Key West. O que fazer, onde comer e como se locomover em Miami.'
 pubDate: '2024-07-12'
 category: 'destino'
 heroImage: '../../assets/miami.jpg'
 ---
 
-Miami é uma das cidades mais vibrantes dos EUA. Praia, arte, música latina, comida de todo canto do mundo — e um calor que não dá trégua.
+Miami tem praia, arte, música latina e comida de todo canto. E um calor que não dá trégua.
 
-## South Beach: muito além das fotos
+## South Beach
 
-South Beach (SoBe) é o coração turístico de Miami, mas tem muito mais do que a parte lotada de turistas.
+South Beach é a parte mais turística de Miami. Lotada, mas vale conhecer.
 
-- **Ocean Drive** — a rua Art Déco mais famosa do mundo. Passeie à tarde e admire a arquitetura
-- **Praia de South Beach** — água quentinha, areia grossa, estrutura boa
-- **Lincoln Road** — rua de pedestres com lojas, restaurantes e gente de todo tipo
-- **Bayside Marketplace** — no centro de Miami, vista para a baía, boa para o fim do dia
+- **Ocean Drive**: rua dos prédios Art Déco. Passeie no fim da tarde
+- **Praia de South Beach**: água quente, areia grossa e boa estrutura
+- **Lincoln Road**: rua de pedestres com lojas e restaurantes
+- **Bayside Marketplace**: no centro, de frente para a baía. Bom para o fim do dia
 
 ## Wynwood: o bairro da arte urbana
 
-Wynwood é um antigo bairro industrial transformado em galeria a céu aberto. Os murais são renovados constantemente por artistas do mundo inteiro.
+Wynwood era um bairro industrial. Hoje as paredes são cobertas de mural, e eles mudam com frequência.
 
 - Passeio gratuito pelas ruas (a qualquer hora do dia)
-- **Wynwood Walls** — a área mais famosa, entrada paga (~US$ 12)
+- **Wynwood Walls**: a área mais famosa, com entrada paga (~US$ 12)
 - Bares e restaurantes criativos por toda a área
 
 ## Little Havana: Cuba em Miami
 
-- **Calle Ocho** — a rua principal, cheia de charuto, dominó e música ao vivo
-- **Versailles Restaurant** — o mais famoso restaurante cubano de Miami, obrigatório
-- **Domino Park** — velho cubanos jogando dominó, uma cena única
+- **Calle Ocho**: rua principal do bairro, com charuto, dominó e música ao vivo
+- **Versailles Restaurant**: o restaurante cubano mais famoso de Miami
+- **Domino Park**: os mais velhos jogando dominó na praça
 
 ## Quanto custou de verdade (dezembro/2025)
 
@@ -65,11 +65,11 @@ Faixas genéricas para planejar, não são o que eu paguei:
 
 ## Dicas práticas
 
-- **Uber e Lyft** são os melhores transportes — Miami não tem metrô que cobre tudo
+- **Uber e Lyft** resolvem quase tudo. O metrô de Miami cobre pouco
 - Protetor solar fator 50+ é essencial, o sol é bravo o ano inteiro
 - Evite motorizar em South Beach: trânsito e estacionamento são um pesadelo
 - Melhor época: **novembro a abril** (sem furacões e menos úmido)
-- De Miami dá para fazer day trip para **Key West** de carro (~3h) — vale muito
+- De Miami dá para ir de carro até **Key West** (~3h). Vale o passeio
 
 ---
 

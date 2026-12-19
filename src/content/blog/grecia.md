@@ -1,12 +1,12 @@
 ---
-title: 'Grécia: o destino que parece irreal (e é acessível)'
-description: 'Santorini, Atenas e praias de água cristalina. Roteiro, custos e dicas de quem foi e voltou apaixonado.'
+title: 'Grécia: Atenas, Santorini e quanto custou Rhodes'
+description: 'Santorini, Atenas e Rhodes. Roteiro, custo real de 2019 e estimativa para planejar hoje.'
 pubDate: '2024-06-10'
 category: 'destino'
 heroImage: '../../assets/grecia.jpg'
 ---
 
-A Grécia estava na minha lista de sonhos há anos. E quando finalmente fui, entendi por que todo mundo que vai quer voltar.
+A Grécia estava na minha lista há anos. Fui em 2019 e voltaria fácil.
 
 ## Por onde começar
 
@@ -14,13 +14,13 @@ A maioria dos voos internacionais pousa em **Atenas** (Aeroporto Eleftherios Ven
 
 ### Atenas em 2 dias
 
-- **Acrópole** — chegue antes das 9h para evitar fila e calor. Vale cada euro.
-- **Bairro de Monastiraki** — mercado, comida barata, vista para a Acrópole.
-- **Plaka** — ruas de pedra, restaurantes com música ao vivo, muito charme.
+- **Acrópole**: chegue antes das 9h para evitar fila e calor.
+- **Monastiraki**: mercado, comida barata e vista para a Acrópole.
+- **Plaka**: ruas de pedra e restaurantes com música ao vivo.
 
 ## Santorini: vale o preço?
 
-Sim, mas planeje com antecedência. Santorini é cara — especialmente em julho e agosto. Se quiser economizar, viaje em **maio ou setembro**: clima ótimo, preços mais baixos, menos turista.
+Sim, mas reserve com antecedência. Santorini é cara, principalmente em julho e agosto. Em **maio ou setembro** o clima continua bom e o preço cai.
 
 ### Dicas de economia em Santorini
 
@@ -66,7 +66,7 @@ Faixas genéricas para planejar, não são o que eu paguei:
 - Adaptador de tomada (tipo C/F)
 - Euros em espécie para lugares menores
 
-A Grécia é um destino que transforma. Vai além das fotos azuis e brancas — é a comida, o povo, o mar. Se ainda não foi, começa a planejar.
+No fim, o que fica é a comida, o mar e o ritmo do lugar. A foto azul e branca é só parte disso. Se der, vá.
 
 ---
 

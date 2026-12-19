@@ -2,7 +2,7 @@
 title: 'Punta Cana: o paraíso caribenho que cabe no bolso'
 description: 'Praias de água turquesa, all inclusive e dicas de quem foi pela primeira vez ao Caribe.'
 pubDate: '2024-04-20'
-heroImage: '../../assets/blog-placeholder-1.jpg'
+heroImage: '../../assets/puntacana.jpg'
 ---
 
 Punta Cana foi minha primeira viagem ao Caribe — e entendi de vez por que tantos brasileiros escolhem a República Dominicana como destino de férias. A água é daquele azul turquesa que você acha que é filtro de foto. Não é.

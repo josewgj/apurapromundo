@@ -35,11 +35,15 @@ Para Punta Cana, sim. Os resorts all inclusive dominicanos têm boa relação cu
 
 ## Quanto custou de verdade (julho/2023)
 
-Das minhas reservas de julho/2023, o único valor fechado que localizei é o **voo de retorno Punta Cana–São Paulo: R$ 7.408,33**, já com assentos. O voo de ida e a hospedagem não estão localizados, então **não tenho um total real dessa viagem** e não vou inventar um.
+Essa viagem começou com o maior perrengue que já tive em aeroporto. Eu tinha comprado as passagens de ida e volta com milhas, por cerca de **R$ 7 mil no total**. Só que esqueci o cartão internacional de vacinação da minha filha, não deixaram a gente embarcar e perdemos o voo.
+
+Na hora, com medo de perder a viagem inteira, comprei uma passagem só de ida no balcão, daquelas que a gente prefere nem lembrar o preço. E o pior: como não embarcamos no voo original, a companhia cancelou a viagem toda, inclusive a volta. Já em Punta Cana, tive que comprar a passagem de retorno de novo: **R$ 7.408,33**, já com assentos.
+
+Ou seja, paguei a viagem duas vezes. A lição que ficou: **documento de criança se confere na véspera, não no aeroporto**, e perder a ida pode cancelar a volta junto.
 
 ## Quanto sai por dia
 
-Sem ida e hospedagem, não dá para calcular meu custo real por dia. Com a estimativa de mercado abaixo, um pacote all inclusive de 7 noites para 2 pessoas sai por R$ 6.000 ÷ 7 = **R$ 857,14/dia** até R$ 12.000 ÷ 7 = **R$ 1.714,29/dia** para o casal, já com comida e bebida no resort. Passagem e passeios entram por fora.
+Com esse perrengue, meu custo real por dia não serve de referência para ninguém. Para planejar a sua viagem, usa a estimativa de mercado abaixo: um pacote all inclusive de 7 noites para 2 pessoas sai por R$ 6.000 ÷ 7 = **R$ 857,14/dia** até R$ 12.000 ÷ 7 = **R$ 1.714,29/dia** para o casal, já com comida e bebida no resort. Passagem e passeios entram por fora.
 
 ## Estimativa de mercado (referência 2026)
 

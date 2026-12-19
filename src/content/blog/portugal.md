@@ -2,7 +2,7 @@
 title: 'Portugal: o país que parece abraço — roteiro completo'
 description: 'Lisboa, Porto, Sintra e praias do Algarve. O destino mais fácil para quem viaja pela primeira vez para a Europa.'
 pubDate: '2024-03-15'
-heroImage: '../../assets/blog-placeholder-2.jpg'
+heroImage: '../../assets/portugal.jpg'
 ---
 
 Portugal foi minha porta de entrada para a Europa. E não é à toa: mesma língua, povo acolhedor, comida incrível e custo de vida mais baixo que a maioria dos países europeus.

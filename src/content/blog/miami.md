@@ -2,7 +2,7 @@
 title: 'Miami: praias, arte e comida boa — roteiro de 4 dias'
 description: 'South Beach, Wynwood, Little Havana e Key West. O que fazer, onde comer e como se locomover em Miami.'
 pubDate: '2024-07-12'
-heroImage: '../../assets/blog-placeholder-5.jpg'
+heroImage: '../../assets/miami.jpg'
 ---
 
 Miami é uma das cidades mais vibrantes dos EUA. Praia, arte, música latina, comida de todo canto do mundo — e um calor que não dá trégua.

@@ -2,7 +2,7 @@
 title: 'Las Vegas: como aproveitar sem gastar uma fortuna'
 description: 'O que fazer na Strip, shows gratuitos, cassinos e dicas de quem foi pela primeira vez.'
 pubDate: '2024-08-20'
-heroImage: '../../assets/blog-placeholder-3.jpg'
+heroImage: '../../assets/lasvegas.jpg'
 ---
 
 Las Vegas é uma das cidades mais únicas do mundo. Não é só sobre cassinos — é sobre a experiência inteira: a Strip iluminada, os shows, a comida, os resorts gigantescos. E tem muito para fazer de graça.

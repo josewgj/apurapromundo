@@ -1,14 +1,14 @@
 ---
-title: 'Portugal: o país que parece abraço — roteiro completo'
-description: 'Lisboa, Porto, Sintra e praias do Algarve. O destino mais fácil para quem viaja pela primeira vez para a Europa.'
+title: 'Portugal: Lisboa, Algarve e quanto custou a viagem'
+description: 'Lisboa, Sintra e Algarve, com os valores reais da nossa viagem de julho de 2024.'
 pubDate: '2024-03-15'
 category: 'destino'
 heroImage: '../../assets/portugal.jpg'
 ---
 
-Portugal foi minha porta de entrada para a Europa. E não é à toa: mesma língua, povo acolhedor, comida incrível e custo de vida mais baixo que a maioria dos países europeus.
+Portugal foi minha primeira viagem à Europa. Mesma língua, comida boa e preço menor que na maioria dos países europeus. Para começar, é o destino mais fácil.
 
-## Por que Portugal é ideal para a primeira viagem à Europa
+## Por que começar por Portugal
 
 - Sem barreira de idioma
 - Voos diretos de São Paulo (Guarulhos) e do Rio
@@ -17,32 +17,32 @@ Portugal foi minha porta de entrada para a Europa. E não é à toa: mesma líng
 
 ## Lisboa em 4 dias
 
-### Dia 1 — Alfama e o castelo
+### Dia 1: Alfama e o castelo
 - Castelo de São Jorge (chegue cedo, fila grande)
-- Bairro de Alfama — ruas de pedra, fado ao vivo à noite
+- Bairro de Alfama: ruas de pedra e fado à noite
 - Miradouro das Portas do Sol para ver o pôr do sol
 
-### Dia 2 — Belém
+### Dia 2: Belém
 - Pastéis de Belém (os originais, fila vale a pena)
 - Torre de Belém
 - Padrão dos Descobrimentos
 
-### Dia 3 — Sintra (day trip)
-- Palácio da Pena — de tirar o fôlego, parece conto de fadas
+### Dia 3: Sintra (bate e volta)
+- Palácio da Pena: o mais famoso de Sintra, chegue cedo
 - Quinta da Regaleira (reserva online com antecedência)
 - Volta para Lisboa no fim da tarde
 
-### Dia 4 — Bairro Alto e LX Factory
+### Dia 4: Bairro Alto e LX Factory
 - Mercado de Ribeira (mercado de food halls)
-- LX Factory aos domingos tem feirinha incrível
+- LX Factory: aos domingos tem feirinha
 - Passeio de barco no Tejo (barato e bonito)
 
-## Porto: 2 dias que valem muito
+## Porto em 2 dias
 
-- **Livraria Lello** — a mais bonita do mundo, reserva online obrigatória
+- **Livraria Lello**: famosa e lotada. Reserve online antes
 - **Caves de vinho do Porto** em Vila Nova de Gaia (a maioria com degustação inclusa)
-- **Ribeira** — a orla histórica, Patrimônio UNESCO
-- **Francesinha** — o prato típico portuense, obrigatório
+- **Ribeira**: a parte histórica, na beira do rio
+- **Francesinha**: o sanduíche típico do Porto. Pesado e bom
 
 ## Quanto custou de verdade (julho/2024)
 

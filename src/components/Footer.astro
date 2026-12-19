@@ -37,8 +37,9 @@ const today = new Date();
 
 <style>
 	footer {
-		padding: 2em 1em 4em 1em;
-		background: linear-gradient(var(--gray-gradient)) no-repeat;
+		padding: 2.5em 2em;
+		background: #f0ebe3;
+		border-top: 1px solid rgb(var(--gray-light));
 		color: rgb(var(--gray));
 		text-align: center;
 	}
@@ -47,10 +48,11 @@ const today = new Date();
 		margin: 0 auto;
 	}
 	.tagline {
-		font-size: 1.1em;
-		font-weight: bold;
-		color: var(--accent);
-		margin-bottom: 0.5em;
+		font-size: 0.75em;
+		letter-spacing: 0.15em;
+		text-transform: uppercase;
+		color: rgb(var(--gray));
+		margin-bottom: 1em;
 	}
 	.social-links {
 		display: flex;
@@ -65,14 +67,15 @@ const today = new Date();
 		gap: 0.4em;
 		text-decoration: none;
 		color: rgb(var(--gray));
-		font-size: 0.9em;
+		font-size: 0.85em;
 		transition: color 0.2s;
 	}
 	.social-links a:hover {
-		color: var(--accent);
+		color: rgb(var(--black));
 	}
 	.copy {
-		font-size: 0.85em;
+		font-size: 0.8em;
 		margin-top: 1em;
+		color: rgb(var(--gray));
 	}
 </style>

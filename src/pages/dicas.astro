@@ -1,0 +1,118 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+---
+
+<!doctype html>
+<html lang="pt-BR">
+	<head>
+		<BaseHead
+			title="Dicas de Viagem | Apura pro Mundo"
+			description="Dicas práticas de quem viaja muito: passagens baratas, seguro viagem, malas, documentos e mais."
+		/>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<h1>Dicas de Viagem ✈️</h1>
+			<p class="intro">O que aprendi viajando — para você não cometer os mesmos erros que eu cometi.</p>
+
+			<section class="dica-section">
+				<h2>✈️ Como achar passagem barata</h2>
+				<ul>
+					<li><strong>Google Flights</strong> — ative alertas de preço para o destino que você quer</li>
+					<li>Viaje em <strong>terça, quarta ou quinta</strong> — geralmente mais barato que fim de semana</li>
+					<li>Compre com <strong>3 a 6 meses de antecedência</strong> para voos internacionais</li>
+					<li>Use milhas — cartões de crédito com programa de pontos são seus amigos</li>
+					<li>Compare no <strong>Kayak, Skyscanner e Decolar</strong> antes de comprar</li>
+					<li>Voos com escala costumam ser bem mais baratos que diretos</li>
+				</ul>
+			</section>
+
+			<section class="dica-section">
+				<h2>🏨 Como escolher e economizar na hospedagem</h2>
+				<ul>
+					<li><strong>Booking.com e Airbnb</strong> — compare os dois antes de decidir</li>
+					<li>Para cidades turísticas europeias, <strong>hostels</strong> são ótimos e seguros</li>
+					<li>Leia sempre as avaliações recentes (últimos 3 meses)</li>
+					<li>Fique em bairros com <strong>acesso fácil ao transporte público</strong></li>
+					<li>Resorts all inclusive fazem sentido no Caribe — tudo já está incluso</li>
+					<li>Reserve com cancelamento gratuito — dá flexibilidade</li>
+				</ul>
+			</section>
+
+			<section class="dica-section">
+				<h2>🛡️ Seguro viagem: não viaje sem</h2>
+				<ul>
+					<li>É <strong>obrigatório</strong> para entrar na Europa (Schengen)</li>
+					<li>Compare no <strong>Seguros Promo</strong> — melhor comparador do Brasil</li>
+					<li>Para os EUA: cobertura mínima de <strong>US$ 100.000</strong> (saúde americana é cara)</li>
+					<li>Verifique se cobre COVID, esportes aquáticos e extravio de bagagem</li>
+					<li>Guarde o número do seguro no celular e impresso na carteira</li>
+				</ul>
+			</section>
+
+			<section class="dica-section">
+				<h2>💳 Dinheiro e cartão no exterior</h2>
+				<ul>
+					<li><strong>Cartão Wise</strong> — sem taxa de câmbio na maioria das moedas</li>
+					<li><strong>Cartão C6 Bank ou Nomad</strong> — também boas opções sem IOF em alguns casos</li>
+					<li>Sempre leve <strong>dinheiro em espécie</strong> para emergências e lugares sem maquininha</li>
+					<li>Avise o seu banco antes de viajar para não ter o cartão bloqueado</li>
+					<li>Nunca carregue todo o dinheiro na mesma carteira</li>
+				</ul>
+			</section>
+
+			<section class="dica-section">
+				<h2>🧳 O que levar na mala</h2>
+				<ul>
+					<li>Adapatdor universal de tomada — essencial na Europa</li>
+					<li>Carregador portátil (powerbank) — salva vidas em dias longos</li>
+					<li>Remédios básicos: analgésico, antidiarreico, protetor solar</li>
+					<li>Cópia digital dos documentos no Google Drive ou iCloud</li>
+					<li>Roupa em camadas se for para Europa no inverno</li>
+					<li>Mala de mão dentro do limite da companhia aérea para não despachar</li>
+				</ul>
+			</section>
+
+			<section class="dica-section">
+				<h2>📱 Apps indispensáveis para viagem</h2>
+				<ul>
+					<li><strong>Google Maps</strong> — funciona offline (baixe o mapa antes)</li>
+					<li><strong>Google Translate</strong> — tradução por câmera salva em restaurantes</li>
+					<li><strong>Uber/Lyft</strong> — nos EUA; <strong>Bolt</strong> na Europa</li>
+					<li><strong>XE Currency</strong> — conversor de moeda em tempo real</li>
+					<li><strong>TripAdvisor</strong> — avaliações de restaurantes e atrações</li>
+					<li><strong>WhatsApp</strong> — wifi calling funciona no exterior</li>
+				</ul>
+			</section>
+		</main>
+		<Footer />
+	</body>
+</html>
+
+<style>
+	.intro {
+		font-size: 1.1em;
+		color: rgb(var(--gray));
+		margin-bottom: 2em;
+	}
+	.dica-section {
+		margin-bottom: 2.5em;
+		padding-bottom: 2em;
+		border-bottom: 1px solid rgb(var(--gray-light));
+	}
+	.dica-section:last-child { border-bottom: none; }
+	.dica-section h2 {
+		font-size: 1.3em;
+		color: var(--accent);
+		margin-bottom: 0.8em;
+	}
+	.dica-section ul {
+		padding-left: 1.5em;
+	}
+	.dica-section li {
+		margin-bottom: 0.5em;
+	}
+</style>

@@ -1,0 +1,197 @@
+---
+import { getCollection } from 'astro:content';
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import FormattedDate from '../components/FormattedDate.astro';
+import Header from '../components/Header.astro';
+import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
+
+const posts = (await getCollection('blog')).sort(
+	(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+).slice(0, 6);
+---
+
+<!doctype html>
+<html lang="pt-BR">
+	<head>
+		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+	</head>
+	<body>
+		<Header />
+
+		<!-- Hero -->
+		<section class="hero">
+			<div class="hero-text">
+				<h1>Do Jardim Apuã<br/><span>para o mundo</span> 🌍</h1>
+				<p>Cresci no Jardim Apuã (SP) e nunca imaginei que um dia estaria na Grécia, em Las Vegas ou em Portugal. Aqui conto como cheguei lá — e como você também pode.</p>
+				<a href="/blog" class="btn">Ver todos os destinos</a>
+				<a href="/sobre" class="btn btn-outline">Minha história</a>
+			</div>
+		</section>
+
+		<!-- Destinos em destaque -->
+		<main>
+			<h2 class="section-title">📍 Destinos recentes</h2>
+			<ul class="post-grid">
+				{posts.map((post) => (
+					<li>
+						<a href={`/blog/${post.id}/`}>
+							{post.data.heroImage && (
+								<img src={post.data.heroImage} alt={post.data.title} />
+							)}
+							<div class="card-body">
+								<h3>{post.data.title}</h3>
+								<p class="desc">{post.data.description}</p>
+								<span class="date"><FormattedDate date={post.data.pubDate} /></span>
+							</div>
+						</a>
+					</li>
+				))}
+			</ul>
+			<div class="center">
+				<a href="/blog" class="btn">Ver todos os destinos →</a>
+			</div>
+
+			<!-- Redes sociais -->
+			<section class="social-cta">
+				<h2>Me acompanhe nas redes 📲</h2>
+				<p>Vídeos, dicas rápidas e bastidores das viagens toda semana.</p>
+				<div class="social-buttons">
+					<a href="https://www.tiktok.com/@apurapromundo" target="_blank" class="btn-social tiktok">TikTok</a>
+					<a href="https://www.instagram.com/apurapromundo" target="_blank" class="btn-social instagram">Instagram</a>
+					<a href="https://www.youtube.com/@apurapromundo" target="_blank" class="btn-social youtube">YouTube</a>
+					<a href="https://www.facebook.com/apurapromundo" target="_blank" class="btn-social facebook">Facebook</a>
+				</div>
+			</section>
+		</main>
+
+		<Footer />
+	</body>
+</html>
+
+<style>
+	/* Hero */
+	.hero {
+		background: linear-gradient(135deg, var(--accent) 0%, #ff9a3c 100%);
+		color: white;
+		padding: 4em 1em;
+		text-align: center;
+	}
+	.hero-text {
+		max-width: 680px;
+		margin: 0 auto;
+	}
+	.hero h1 {
+		font-size: 2.8em;
+		color: white;
+		margin-bottom: 0.4em;
+		line-height: 1.15;
+	}
+	.hero h1 span {
+		color: #fff3e0;
+	}
+	.hero p {
+		font-size: 1.1em;
+		opacity: 0.95;
+		margin-bottom: 1.5em;
+	}
+	.btn {
+		display: inline-block;
+		background: white;
+		color: var(--accent);
+		padding: 0.7em 1.6em;
+		border-radius: 50px;
+		font-weight: bold;
+		text-decoration: none;
+		margin: 0.4em;
+		transition: transform 0.15s;
+	}
+	.btn:hover { transform: translateY(-2px); color: var(--accent-dark); }
+	.btn-outline {
+		background: transparent;
+		border: 2px solid white;
+		color: white;
+	}
+	.btn-outline:hover { background: white; color: var(--accent); }
+
+	/* Posts grid */
+	.section-title {
+		font-size: 1.6em;
+		margin-bottom: 1em;
+		margin-top: 0;
+	}
+	.post-grid {
+		list-style: none;
+		padding: 0;
+		margin: 0 0 2em 0;
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+		gap: 1.5em;
+	}
+	.post-grid li a {
+		display: block;
+		text-decoration: none;
+		color: inherit;
+		background: white;
+		border-radius: 12px;
+		overflow: hidden;
+		box-shadow: var(--box-shadow);
+		transition: transform 0.15s;
+	}
+	.post-grid li a:hover { transform: translateY(-4px); }
+	.post-grid img {
+		width: 100%;
+		height: 180px;
+		object-fit: cover;
+		border-radius: 0;
+	}
+	.card-body { padding: 1em; }
+	.card-body h3 {
+		font-size: 1.1em;
+		margin-bottom: 0.3em;
+	}
+	.desc {
+		font-size: 0.9em;
+		color: rgb(var(--gray));
+		margin-bottom: 0.5em;
+	}
+	.date {
+		font-size: 0.8em;
+		color: rgb(var(--gray));
+	}
+	.center { text-align: center; margin: 1em 0 3em; }
+	.center .btn { background: var(--accent); color: white; }
+	.center .btn:hover { background: var(--accent-dark); }
+
+	/* Social CTA */
+	.social-cta {
+		background: var(--accent-light);
+		border-radius: 16px;
+		padding: 2.5em 2em;
+		text-align: center;
+		margin-top: 2em;
+	}
+	.social-cta h2 { font-size: 1.5em; margin-bottom: 0.3em; }
+	.social-cta p { color: rgb(var(--gray)); margin-bottom: 1.5em; }
+	.social-buttons {
+		display: flex;
+		justify-content: center;
+		gap: 0.8em;
+		flex-wrap: wrap;
+	}
+	.btn-social {
+		display: inline-block;
+		padding: 0.6em 1.4em;
+		border-radius: 50px;
+		font-weight: bold;
+		text-decoration: none;
+		color: white;
+		font-size: 0.95em;
+		transition: opacity 0.15s;
+	}
+	.btn-social:hover { opacity: 0.85; color: white; }
+	.tiktok { background: #000; }
+	.instagram { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+	.youtube { background: #FF0000; }
+	.facebook { background: #1877F2; }
+</style>

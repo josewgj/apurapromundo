@@ -10,12 +10,12 @@ Muita gente acha Gramado caro antes de pesquisar. Fomos em família, de **27/07 
 
 ## O roteiro que fizemos
 
-- **Porto Alegre**: 1 noite na chegada e 1 noite antes do voo de volta
-- **Gramado**: 4 noites, nossa base na Serra Gaúcha
-- **Skyglass, em Canela**: plataforma de vidro sobre o cânion. Foi o passeio que mais impressionou a gente
-- **Lago Negro**: pedalinho e pinheiros em volta do lago
-- **Mini Mundo**: cidade em miniatura. Minha filha adorou, eu também
-- **Reino do Chocolate**: parada obrigatória para quem vai com criança
+- **Porto Alegre**: 1 noite na chegada e 1 noite antes do voo de volta.
+- **Gramado**: 4 noites, nossa base na Serra Gaúcha.
+- **Skyglass, em Canela**: plataforma de vidro sobre o cânion. Foi o passeio que mais impressionou a gente.
+- **Lago Negro**: pedalinho e pinheiros em volta do lago.
+- **Mini Mundo**: cidade em miniatura. Minha filha adorou, eu também.
+- **Reino do Chocolate**: parada obrigatória para quem vai com criança.
 
 ## Quanto custou de verdade
 
@@ -32,11 +32,11 @@ Esse total é só voo, hospedagem e carro. Alimentação, passeios e compras fic
 
 ## Quanto sai por dia
 
-- **Reservas por dia:** R$ 6.845,46 ÷ 7 dias = **R$ 977,92/dia** para a família (2 adultos + 1 criança), sem alimentação e passeios
-- **Por pessoa:** R$ 977,92 ÷ 3 = **R$ 325,97/dia**
-- **Hospedagem:** R$ 2.716,08 ÷ 6 diárias = **R$ 452,68/noite**
-- **Carro:** R$ 2.413,68 ÷ 6 diárias de locação = **R$ 402,28/dia**, já com proteções e adicionais
-- **Voo:** R$ 1.715,70 ÷ 3 passageiros = **R$ 571,90 por pessoa**, ida e volta com assentos
+- **Reservas por dia:** R$ 6.845,46 ÷ 7 dias = **R$ 977,92/dia** para a família (2 adultos + 1 criança), sem alimentação e passeios.
+- **Por pessoa:** R$ 977,92 ÷ 3 = **R$ 325,97/dia**.
+- **Hospedagem:** R$ 2.716,08 ÷ 6 diárias = **R$ 452,68/noite**.
+- **Carro:** R$ 2.413,68 ÷ 6 diárias de locação = **R$ 402,28/dia**, já com proteções e adicionais.
+- **Voo:** R$ 1.715,70 ÷ 3 passageiros = **R$ 571,90 por pessoa**, ida e volta com assentos.
 
 ## O que eu faria de novo
 

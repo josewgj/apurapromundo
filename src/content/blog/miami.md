@@ -74,3 +74,11 @@ Faixas genéricas para planejar, não são o que eu paguei:
 ---
 
 📱 **Fotos e vídeos de Miami no [Instagram](https://www.instagram.com/apurapromundo) e [TikTok](https://www.tiktok.com/@apurapromundo).**
+
+## Comidinhas de Miami
+
+Na viagem a gente comeu carne no Dolores But You Can Call Me Lolita, em Brickell. Eu tinha esquecido o nome do restaurante, a garrafa de vinho na foto entregou.
+
+Na estrada de Miami para Orlando, a parada foi no Cracker Barrel. O Skinny Louie, pouco falado, foi um dos melhores smash que a gente provou. E o cheesecake de Oreo do Cheesecake Factory fechou a lista.
+
+Qual desses você colocaria no seu roteiro?

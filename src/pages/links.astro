@@ -1,0 +1,97 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+
+const ASSIST = 'https://assistcard.com/br/b2c/afiliados?utm_source=mais&utm_medium=maisplataforma&utm_campaign=apurapromundo&m_token=239c97a6-aa7f-44a3-8d8c-2d5da54142f3';
+
+const grupos = [
+	{
+		titulo: '🧳 Mala de mão sem perrengue',
+		itens: [
+			{ nome: 'Kit frascos 100 ml (regra do voo internacional)', preco: 'R$ 69,90', url: 'https://s.shopee.com.br/50bennI2QD' },
+			{ nome: 'Kit 11 frascos de viagem', preco: 'R$ 21,99', url: 'https://s.shopee.com.br/9ARDlU5pve' },
+			{ nome: 'Organizador de mala 7 peças', preco: 'R$ 29,90', url: 'https://s.shopee.com.br/1CyqcjbdP' },
+			{ nome: 'Saco porta-tênis pra mala', preco: 'R$ 14,99', url: 'https://s.shopee.com.br/1LiMRBopgM' },
+			{ nome: 'Copo térmico 1200 ml com canudo', preco: 'R$ 52,99', url: 'https://s.shopee.com.br/20y3ELEdy7' },
+		],
+	},
+	{
+		titulo: '🏖️ Praia',
+		itens: [
+			{ nome: 'Saída de praia', preco: 'R$ 54,31', url: 'https://s.shopee.com.br/9V44A9TgYH' },
+			{ nome: 'Maiô / vestido de praia', preco: 'R$ 86,99', url: 'https://s.shopee.com.br/qm5qEa0vy' },
+			{ nome: 'Biquíni fio duplo', preco: 'R$ 44,03', url: 'https://s.shopee.com.br/3qPhPkxiqE' },
+			{ nome: 'Protetor solar facial FPS 60', preco: 'R$ 39,99', url: 'https://s.shopee.com.br/2Latd1BPr0' },
+		],
+	},
+	{
+		titulo: '🏙️ Passeio na cidade',
+		itens: [
+			{ nome: 'Bolsa transversal antifurto', preco: 'R$ 100,00', url: 'https://s.shopee.com.br/2LatcyLuLp' },
+			{ nome: 'Bolsa transversal feminina', preco: 'R$ 128,00', url: 'https://s.shopee.com.br/1qed22oc69' },
+			{ nome: 'Escova secadora + secador portátil', preco: 'R$ 98,90', url: 'https://s.shopee.com.br/7pvqB7HlEw' },
+		],
+	},
+];
+---
+
+<!doctype html>
+<html lang="pt-BR">
+	<head>
+		<BaseHead
+			title="Links | Apura pro Mundo"
+			description="Tudo o que a gente usa e indica pra viajar: seguro viagem, conta em dólar e achadinhos de mala e praia."
+		/>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<h1>Links do Apura pro Mundo ✈️</h1>
+			<p class="intro">O que a gente usa e indica pra viajar com a família.</p>
+
+			<div class="botoes">
+				<a class="botao forte" href={ASSIST} target="_blank" rel="sponsored noopener">🛡️ Seguro viagem Assist Card<span>Obrigatório pra Europa. Cote em 2 minutos</span></a>
+				<a class="botao" href="/blog/cupom-nomad/">💳 Conta em dólar Nomad<span>Com o nosso código de convidado</span></a>
+				<a class="botao" href="/blog/produtos-de-viagem/">🔌 Produtos de viagem que a gente usa<span>Adaptador, mala, power bank e mais</span></a>
+				<a class="botao" href="/blog/">📍 Quanto custou cada viagem<span>Valores reais das reservas</span></a>
+			</div>
+
+			<h2 class="secao">Achadinhos de viagem 🛍️</h2>
+			{grupos.map((g) => (
+				<section class="grupo">
+					<h3>{g.titulo}</h3>
+					<ul>
+						{g.itens.map((i) => (
+							<li><a href={i.url} target="_blank" rel="sponsored noopener">{i.nome}</a> <span class="preco">{i.preco}</span></li>
+						))}
+					</ul>
+				</section>
+			))}
+			<p class="aviso">Preços da Shopee de dezembro/2026, podem mudar. Alguns links são de afiliado: você paga o mesmo preço e o canal ganha uma pequena comissão. Obrigada por ajudar o Apura pro Mundo a continuar viajando! 💛</p>
+		</main>
+		<Footer />
+	</body>
+</html>
+
+<style>
+	main { max-width: 560px; }
+	.intro { color: rgb(var(--gray)); margin-bottom: 1.5em; }
+	.botoes { display: flex; flex-direction: column; gap: 0.8em; margin-bottom: 2.5em; }
+	.botao {
+		display: block; text-decoration: none; color: rgb(var(--black));
+		border: 1px solid rgb(var(--gray-light)); border-radius: 14px;
+		padding: 1em 1.2em; font-weight: 600; transition: box-shadow 0.2s;
+	}
+	.botao span { display: block; font-weight: normal; font-size: 0.85em; color: rgb(var(--gray)); margin-top: 0.2em; }
+	.botao:hover { box-shadow: var(--box-shadow); }
+	.botao.forte { background: var(--accent-light); border-color: transparent; }
+	.secao { font-size: 1.4em; margin-bottom: 0.6em; }
+	.grupo { border: 1px solid rgb(var(--gray-light)); border-radius: 12px; padding: 1.2em 1.4em; margin-bottom: 1.2em; }
+	.grupo h3 { margin: 0 0 0.6em; font-size: 1.1em; }
+	.grupo ul { list-style: none; padding: 0; margin: 0; }
+	.grupo li { display: flex; justify-content: space-between; gap: 1em; padding: 0.5em 0; border-bottom: 1px solid rgb(var(--gray-light)); }
+	.grupo li:last-child { border-bottom: none; }
+	.preco { white-space: nowrap; color: rgb(var(--gray)); font-size: 0.9em; }
+	.aviso { font-size: 0.8em; color: rgb(var(--gray)); margin-top: 1.5em; }
+</style>

@@ -124,3 +124,48 @@ Sol do Caribe não perdoa. Passa antes de sair e repõe na praia.
 
 Bolso escondido pra praia e pra cidade.
 [Ver na Shopee](https://s.shopee.com.br/2LatcyLuLp)
+
+### Boné Brasileira bordado aba curva
+
+Nota 4.9. Pra praia e passeio, a aba curva protege o rosto do sol.
+[Ver na Shopee](https://s.shopee.com.br/5AvIYFKAfQ)
+
+### Fone clip-on Bluetooth Bettdow
+
+Nota 4.9. Pra voo e caminhada, prende na orelha sem entrar no ouvido.
+[Ver na Shopee](https://s.shopee.com.br/AAJyVeDU3Y)
+
+### Cordão de proteção para celular universal anti-perda
+
+Nota 4.9. Pra praia, passeio e foto sem medo de derrubar o celular.
+[Ver na Shopee](https://s.shopee.com.br/6VQg955Kcs)
+
+### Kit 2 blusas infantis térmicas peluciadas manga longa
+
+Segunda pele pra criança em viagem de frio, neve e ar-condicionado forte.
+[Ver na Shopee](https://s.shopee.com.br/qmJOkpLrz)
+
+### Protetor de orelha gatinho peluciado infantil
+
+Nota 4.9. Orelha quentinha pra criança em viagem de frio e neve.
+[Ver na Shopee](https://s.shopee.com.br/7VJDL7IfyL)
+
+### Kit 3 faixas elásticas de tecido pra treino
+
+Nota 4.9. Treino em viagem sem academia. Cabe em qualquer mala.
+[Ver na Shopee](https://s.shopee.com.br/90817vpLou)
+
+### Meia beach tênis cano médio antiderrapante
+
+Nota 4.8. Areia quente sem queimar o pé.
+[Ver na Shopee](https://s.shopee.com.br/5LEilBphM2)
+
+### Kit 10 mini pincéis de maquiagem com estojo de viagem
+
+Nota 4.9. Necessaire enxuta, sem pincel solto na mala.
+[Ver na Shopee](https://s.shopee.com.br/4fz1y0r1bi)
+
+### Livro infantil 365 atividades para meninas
+
+Nota 4.9. Voo longo e espera em aeroporto com criança, sem depender de tela.
+[Ver na Shopee](https://s.shopee.com.br/9fNhvHNeTF)
